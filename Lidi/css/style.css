@@ -1,0 +1,178 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body 
+{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f8e6f0; /* rosa claro */;
+    color:#333;
+    padding:1rem;
+}
+
+/*Estilização do Header*/
+header.inicio {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header.inicio img, .foto {
+ width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #b44a87; /*Roxo rosado */;
+  margin-bottom: 1rem;
+}
+
+header.inicio {
+    text-align: center;
+    margin-bottom:0.2rem;
+}    
+
+header.inicio p {
+    color: #7b1a3a; /*vinho escuro*/
+    margin-bottom: 1rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px; /* aumenta a largura máxima em telas grandes */
+    margin: 0 auto;
+    padding: 1rem;     /* espaço lateral interno */
+    display: flex;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+/*Lado Esquerdo*/
+.ladoe {
+    background-color: #b44a87; /*roxo rosado*/
+    padding: 2rem 1rem;
+    flex: 1.3;
+    text-align: right;
+    border-radius: 15px;
+}
+
+.ladoe h2 {
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #f8e6f0;/*Rosa claro*/
+}
+
+/*Lado Direito*/
+.ladod {
+    padding: 2rem;
+    text-align: left;
+    box-shadow: 0 2px 8px rgba (0,0,0,0.1);
+    background-color: #ffffff;
+    border-radius: 15px;
+    flex: 1;
+}
+
+.ladod section {
+    margin-bottom: 2rem;
+}
+
+.ladod h1 {
+    font-size:20px ;
+    color: #7b1a3a; /*Vinho escuro*/;
+    border-bottom: 3px solid #e07bb1; /*Rosa médio */;
+    margin-bottom: 1rem;
+    padding-bottom: 5px;
+}
+
+.ladod h2{
+    margin-top: 1.5rem; /*espaço acima dos titulos*/
+    margin-bottom: 0.5rem; /*espaço abaixo dos titulos*/ 
+}
+
+.ladod p {
+    margin: 0.25rem 0; /*paragrafos mais espaçados*/
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/*Seções do currículo*/
+.dados, .objetivo, .formacao, .complementares, .experiencia{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    background-color: #ffff;
+    border-radius: 8px;
+    box-shadow:0 2px 8px rgba (0,0,0,0.1);
+    padding-right: 8px;
+    padding-left:5px;
+}
+
+/*Listas ordenadas*/
+.cursos ol, .ladod {
+    margin-left: 1.5rem;
+    list-style-position: inside; /* coloca os números dentro do bloco */
+    padding-left: 8px;  /* remove espaço extra à esquerda */
+    padding-right: 10px;
+}
+
+.cursos, .ladod ol li {
+    margin-bottom: 0.7rem;
+    color: #333;
+    padding-right: 8px;
+}
+
+.cursos ol li ::marker {
+    color: #b44a87; /*roxo rosado*/
+    font-weight: bold;
+}
+
+/*Parágrafos*/
+p 
+{
+    margin: 5px 0;
+}
+
+a 
+{
+    color: #17171a;
+    border-bottom: #9b59b6;
+    text-decoration: none;
+    padding: 3px;
+    border-radius: 4px;
+}
+
+a:hover 
+{
+    background-color: #b44a87; /* Vinho escuro, escurece ao passar o mouse*/
+}
+
+/*Responsividade*/
+@media screen and (max-width:800px) {
+    .container {
+        flex-direction: column;
+        padding:0 1rem;
+    }
+}
+
+.ladoe,
+.ladod {
+    width: 100%;
+    margin: 0 auto;
+}
+
+header.inicio img, .foto {
+    width: 120px;
+    height: 120px;
+}
+
+.ladoe {
+    text-align: center;
+}
+
+.ladod {
+    padding: 1.5rem 1rem;
+}
